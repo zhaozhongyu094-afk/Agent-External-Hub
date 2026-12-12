@@ -1,0 +1,86 @@
+{
+  "pin": "99256dfe4b8630d707743d8917f326cf600c9eeb",
+  "sha256": {
+    "LICENSE": "ab8af1ab386ef1fdd91f4e852083fc3258659929d39123f608dc91a30a351a08",
+    "projects/uart/uart.c": "133d17c19353d5994ff73ed4b99118b56fa0f1fa855c49bdc187003a538d2ac9",
+    "include/system_stm32f4xx.c": "27e148843bd9896bbb1e86c32e66ea65cb4a4aad92d4144c0d1ef03b58f91c72",
+    "include/system_stm32f4xx.h": "4fe3a7f6c03882c480cbb536c359a2fa58058cc6a1b3665e48946616f887d1c7"
+  },
+  "tools": {
+    "zig": "0.14.1",
+    "renode": "Renode v1.17.1",
+    "qemu-system-arm": "xPack QEMU emulator version 9.2.4"
+  },
+  "frame_hex": "68747470733a2f2f6675726b616e2e73706163652f0a00",
+  "clock": {
+    "elf_sha256": "edd4779ab339c6104f9da06fd8c2cb6a55ba6f71528d59c09c7547f162a19004",
+    "reset": "0x8000011",
+    "sp": "0x20020000",
+    "qemu": {
+      "diagnostic": [
+        "stm32_rcc_write: The RCC peripheral only supports enable and reset in QEMU"
+      ],
+      "last_blocks": [
+        "0x08000158:",
+        "0x08000158:",
+        "0x0800015a:"
+      ],
+      "first_frame": "",
+      "matches": false,
+      "result": "BLOCKED_RCC"
+    },
+    "renode": {
+      "warnings": [
+        "rcc: Unhandled write to offset 0x4. Unhandled bits: [29] when writing value 0x7405408. Tags: RESERVED (0x0).",
+        "flash_controller: Unhandled write to offset 0x0. Unhandled bits: [8-10] when writing value 0x705. Tags: PRFTEN (0x1), ICEN (0x1), DCEN (0x1)."
+      ],
+      "pc_cr_cfgr": [
+        "0x8000100",
+        "0x03030483",
+        "0x0000940A"
+      ],
+      "first_frame": "68747470733a2f2f6675726b616e2e73706163652f0a00",
+      "matches": true,
+      "result": "FRAME_OK"
+    }
+  },
+  "bypass": {
+    "elf_sha256": "39dce7fbe88f088c6fbeed379cbb63bb9faf33e4b0390a6334932c368e15a7c6",
+    "reset": "0x8000011",
+    "sp": "0x20020000",
+    "qemu": {
+      "diagnostic": [],
+      "last_blocks": [
+        "0x080000fe:",
+        "0x08000102:",
+        "0x080000f8:"
+      ],
+      "first_frame": "68747470733a2f2f6675726b616e2e73706163652f0a00",
+      "matches": true,
+      "result": "FRAME_OK"
+    },
+    "renode": {
+      "warnings": [],
+      "pc_cr_cfgr": [
+        "0x800010a",
+        "0x00000483",
+        "0x00000000"
+      ],
+      "first_frame": "68747470733a2f2f6675726b616e2e73706163652f0a00",
+      "matches": true,
+      "result": "FRAME_OK"
+    }
+  },
+  "mock": {
+    "first_frame": "68747470733a2f2f6675726b616e2e73706163652f0a00",
+    "brr": 365,
+    "sr_polls": 23,
+    "matches": true
+  },
+  "sil": {
+    "first_frame": "68747470733a2f2f6675726b616e2e73706163652f0a00",
+    "brr": 365,
+    "sr_polls": 83950,
+    "matches": true
+  }
+}

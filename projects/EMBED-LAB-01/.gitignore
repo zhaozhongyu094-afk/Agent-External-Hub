@@ -1,0 +1,10 @@
+/out/
+/.tools/
+__pycache__/
+*.py[cod]
+*.exe
+*.o
+*.elf
+*.wasm
+*.bin
+.zig-cache/
