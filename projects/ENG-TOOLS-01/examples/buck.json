@@ -1,0 +1,25 @@
+{
+  "schema": "eng-tools.input/v1",
+  "tool": "buck",
+  "case": "P1 · 9–15 V 输入的 5 V 传感器电源",
+  "source": "合成设计 P1，连续导通稳态。器件界限均为题设，未对应实物。",
+  "inputs": {
+    "vin": {"nominal": "12 V", "min": "9 V", "max": "15 V"},
+    "vout": {"nominal": "5 V", "tol": "3 %"},
+    "load": {"nominal": "2 A", "min": "800 mA", "max": "2.4 A"},
+    "frequency": {"nominal": "500 kHz", "tol": "10 %"},
+    "inductance": {"nominal": "10 uH", "tol": "20 %", "source": "P1 工作电流下的有效电感范围"},
+    "capacitance": {"nominal": "47 µF", "tol": "20 %", "source": "P1 已计入工作偏压与温度的有效电容"},
+    "esr": {"nominal": "10 mΩ", "min": "8 mΩ", "max": "15 mΩ"},
+    "ripple_limit": "30 mV",
+    "ripple_current_limit": "1 A",
+    "current_limit": "3 A",
+    "saturation_current": "3.2 A",
+    "dcr": {"nominal": "50 mOhm", "tol": "10 %"},
+    "feedback": {
+      "reference": {"nominal": "800 mV", "tol": "1 %"},
+      "top": {"nominal": "52.5 kΩ", "tol": "1 %"},
+      "bottom": {"nominal": "10 kOhm", "tol": "1 %"}
+    }
+  }
+}

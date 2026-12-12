@@ -1,0 +1,61 @@
+{
+  "pages": [
+    {
+      "page": 1,
+      "case": "P1",
+      "table_found": true,
+      "all_cells_including_blanks_match": true
+    },
+    {
+      "page": 2,
+      "case": "M1",
+      "table_found": true,
+      "all_cells_including_blanks_match": true
+    },
+    {
+      "page": 3,
+      "case": "B1",
+      "table_found": true,
+      "all_cells_including_blanks_match": true
+    },
+    {
+      "page": 4,
+      "case": "B2",
+      "table_found": true,
+      "all_cells_including_blanks_match": true
+    },
+    {
+      "page": 5,
+      "case": "P1",
+      "table_found": false,
+      "all_cells_including_blanks_match": false
+    },
+    {
+      "page": 6,
+      "case": "M1",
+      "table_found": false,
+      "all_cells_including_blanks_match": false
+    },
+    {
+      "page": 7,
+      "case": "B1",
+      "table_found": false,
+      "all_cells_including_blanks_match": false
+    },
+    {
+      "page": 8,
+      "case": "B2",
+      "table_found": false,
+      "all_cells_including_blanks_match": false
+    }
+  ],
+  "first_ms": 256.3858,
+  "repeat_ms": [
+    364.3311,
+    265.5004,
+    678.8433,
+    363.8844,
+    242.7134
+  ],
+  "median_ms": 363.8844
+}

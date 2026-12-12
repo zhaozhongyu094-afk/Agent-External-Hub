@@ -1,0 +1,27 @@
+{
+  "schema": "eng-tools.input/v1",
+  "tool": "pins",
+  "case": "B1 · 串口、I²C 和两路 PWM 共用六个焊盘",
+  "source": "B1 为合成布线窗口。ST DS9716 Rev 11，图 11 p.33、引脚说明 pp.41–42、复用表 pp.44–45。只列本题候选，非全芯片。https://www.st.com/resource/en/datasheet/stm32f401cc.pdf",
+  "inputs": {
+    "device": "STM32F401CC",
+    "package": "UFQFPN48",
+    "pins": [
+      {"pad": "PA9", "number": "30", "af": {"TIM1_CH2": 1, "USART1_TX": 7}},
+      {"pad": "PA10", "number": "31", "af": {"TIM1_CH3": 1, "USART1_RX": 7}},
+      {"pad": "PB6", "number": "42", "af": {"I2C1_SCL": 4, "USART1_TX": 7}},
+      {"pad": "PB7", "number": "43", "af": {"I2C1_SDA": 4, "USART1_RX": 7}},
+      {"pad": "PB8", "number": "45", "af": {"I2C1_SCL": 4}},
+      {"pad": "PB9", "number": "46", "af": {"I2C1_SDA": 4}}
+    ],
+    "reserved": [],
+    "requests": [
+      {"signal": "USART1_TX"},
+      {"signal": "USART1_RX"},
+      {"signal": "I2C1_SCL"},
+      {"signal": "I2C1_SDA"},
+      {"signal": "TIM1_CH2"},
+      {"signal": "TIM1_CH3"}
+    ]
+  }
+}

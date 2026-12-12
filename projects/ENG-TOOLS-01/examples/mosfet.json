@@ -1,0 +1,20 @@
+{
+  "schema": "eng-tools.input/v1",
+  "tool": "mosfet",
+  "case": "M1 · 24 V 电机的单管 PWM 热预算",
+  "source": "合成台架 M1，单颗低侧开关。电流按导通段近似平顶，给定参数仅作计算练习。",
+  "inputs": {
+    "v_bus": "24 V",
+    "on_current": {"nominal": "8 A", "tol": "12.5 %"},
+    "duty": "60 %",
+    "frequency": "20 kHz",
+    "rds_hot": {"nominal": "8 mΩ", "min": "6 mΩ", "max": "12 mΩ", "source": "M1 题设，10 V 栅压、全工作温区等效导通电阻"},
+    "rise": {"nominal": "40 ns", "tol": "20 %"},
+    "fall": {"nominal": "60 ns", "tol": "20 %"},
+    "gate_charge": "40 nC",
+    "drive": "10 V",
+    "theta_ja": {"nominal": "45 K/W", "min": "35 K/W", "max": "60 K/W", "source": "M1 题设，当前板和散热条件下的有效热阻"},
+    "ambient": {"nominal": "40 °C", "min": "30 °C", "max": "55 °C"},
+    "junction_limit": "110 °C"
+  }
+}

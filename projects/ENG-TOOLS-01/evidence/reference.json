@@ -1,0 +1,216 @@
+{
+  "route": "reference",
+  "os": "Windows",
+  "os_release": "11",
+  "arch": "AMD64",
+  "python": "3.13.9",
+  "clock": "perf_counter_ns",
+  "repeats": 5,
+  "human_ms": null,
+  "review_ms": null,
+  "samples": {
+    "buck": {
+      "argv_after_python_B": [
+        "bench/reference.py",
+        "buck",
+        "--repeats",
+        "0"
+      ],
+      "first_process_ms": 4639.2057,
+      "repeat_process_ms": [
+        3583.9323,
+        2932.4835,
+        4207.408,
+        4100.4623,
+        3445.7698
+      ],
+      "repeat_process_median_ms": 3583.9323,
+      "in_process": {
+        "answer": {
+          "nominal": {
+            "delta_A": 0.5833333333333333,
+            "peak_A": 2.2916666666666665,
+            "valley_A": 1.7083333333333335,
+            "bound_mV": 8.936170212765958,
+            "copper_mW": 201.4178240740741
+          },
+          "corners": 256,
+          "bounds": {
+            "delta_A": [
+              0.3337962962962963,
+              0.939398148148148
+            ],
+            "peak_A": [
+              0.9668981481481481,
+              2.8696990740740738
+            ],
+            "valley_A": [
+              0.33030092592592597,
+              2.2331018518518517
+            ],
+            "bound_mV": [
+              4.015455381235523,
+              21.03097036161457
+            ],
+            "copper_mW": [
+              29.21782487782922,
+              320.84464903674404
+            ]
+          },
+          "feedback_V": [
+            4.867663366336634,
+            5.135696969696969
+          ]
+        },
+        "first_ms": 2257.8819,
+        "repeat_ms": [
+          371.3507,
+          329.8636,
+          412.8402,
+          343.0288,
+          427.8399
+        ],
+        "repeat_median_ms": 371.3507
+      }
+    },
+    "mosfet": {
+      "argv_after_python_B": [
+        "bench/reference.py",
+        "mosfet",
+        "--repeats",
+        "0"
+      ],
+      "first_process_ms": 2242.7816,
+      "repeat_process_ms": [
+        3083.6665,
+        2589.0694,
+        2696.2728,
+        2673.4213,
+        2033.5361
+      ],
+      "repeat_process_median_ms": 2673.4213,
+      "in_process": {
+        "answer": {
+          "nominal": {
+            "conduction_mW": 307.20000000000005,
+            "overlap_mW": 192.00000000000006,
+            "device_W": 0.4992000000000001,
+            "drive_mW": 8.000000000000002,
+            "tj_C": 62.464
+          },
+          "corners": 64,
+          "bounds": {
+            "conduction_mW": [
+              176.4,
+              583.2
+            ],
+            "overlap_mW": [
+              134.40000000000003,
+              259.20000000000005
+            ],
+            "device_W": [
+              0.3108000000000001,
+              0.8424000000000003
+            ],
+            "drive_mW": [
+              8.000000000000002,
+              8.000000000000002
+            ],
+            "tj_C": [
+              40.877999999999986,
+              105.54400000000004
+            ]
+          }
+        },
+        "first_ms": 1195.795,
+        "repeat_ms": [
+          100.4957,
+          112.5812,
+          139.3445,
+          111.2829,
+          107.2805
+        ],
+        "repeat_median_ms": 111.2829
+      }
+    },
+    "pins": {
+      "argv_after_python_B": [
+        "bench/reference.py",
+        "pins",
+        "--repeats",
+        "0"
+      ],
+      "first_process_ms": 883.399,
+      "repeat_process_ms": [
+        803.9768,
+        889.1141,
+        772.2848,
+        727.6008,
+        808.9996
+      ],
+      "repeat_process_median_ms": 803.9768,
+      "in_process": {
+        "answer": {
+          "greedy_missed": [
+            "TIM1_CH2",
+            "TIM1_CH3"
+          ],
+          "matching": {
+            "USART1_TX": "PB6",
+            "USART1_RX": "PB7",
+            "I2C1_SCL": "PB8",
+            "I2C1_SDA": "PB9",
+            "TIM1_CH2": "PA9",
+            "TIM1_CH3": "PA10"
+          },
+          "available_if_PB8_reserved": 5
+        },
+        "first_ms": 491.2479,
+        "repeat_ms": [
+          0.6868,
+          0.9485,
+          0.9027,
+          0.9039,
+          0.7762
+        ],
+        "repeat_median_ms": 0.9027
+      }
+    },
+    "board": {
+      "argv_after_python_B": [
+        "bench/reference.py",
+        "board",
+        "--repeats",
+        "0"
+      ],
+      "first_process_ms": 312.038,
+      "repeat_process_ms": [
+        308.5506,
+        237.3822,
+        344.9653,
+        325.6629,
+        385.4568
+      ],
+      "repeat_process_median_ms": 325.6629,
+      "in_process": {
+        "answer": {
+          "nets": 8,
+          "endpoints": 20,
+          "after_swap": [
+            "UART_RX",
+            "UART_TX"
+          ]
+        },
+        "first_ms": 26.1056,
+        "repeat_ms": [
+          18.9154,
+          4.6759,
+          4.7808,
+          4.9964,
+          4.7084
+        ],
+        "repeat_median_ms": 4.7808
+      }
+    }
+  }
+}

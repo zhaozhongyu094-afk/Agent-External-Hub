@@ -1,0 +1,23 @@
+{
+  "schema": "eng-tools.input/v1",
+  "tool": "board",
+  "case": "B2 · 复核 B1 的实脚网络、上拉和连接器",
+  "source": "合成设计 B2。按 B1 唯一解手工冻结焊盘号，网络名及物料约束由本题给出。",
+  "inputs": {
+    "components": [
+      {"ref": "U1", "value": "STM32F401CC", "footprint": "Demo:UFQFPN48"},
+      {"ref": "R1", "value": "4.7 kΩ", "fields": {"Tolerance": "1%"}},
+      {"ref": "R2", "value": "4.7 kΩ", "fields": {"Tolerance": "1%"}}
+    ],
+    "nets": [
+      {"name": "UART_TX", "nodes": ["U1.42", "J1.1"]},
+      {"name": "UART_RX", "nodes": ["U1.43", "J1.2"]},
+      {"name": "I2C_SCL", "nodes": ["U1.45", "J1.3", "R1.2"]},
+      {"name": "I2C_SDA", "nodes": ["U1.46", "J1.4", "R2.2"]},
+      {"name": "PWM_A", "nodes": ["U1.30", "J1.5"]},
+      {"name": "PWM_B", "nodes": ["U1.31", "J1.6"]},
+      {"name": "+3V3", "nodes": ["R1.1", "R2.1", "U1.48", "J1.7"]},
+      {"name": "GND", "nodes": ["U1.47", "J1.8"]}
+    ]
+  }
+}
